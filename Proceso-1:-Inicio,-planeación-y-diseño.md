@@ -22,7 +22,7 @@ A continuación podrás ver los modelos, controladores y las rutas también llam
   * [/api/users](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Servicio---Endpoints#usuarios---apiusers)
   * [/api/auth](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Servicio---Endpoints#autentificación---apiauth)
   * [/api/articles](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Servicio---Endpoints#artículos---apiarticles)
-  *[/api/novelties](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Servicio---Endpoints#noticias---apinovelties)
+  * [/api/novelties](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Servicio---Endpoints#noticias---apinovelties)
   * [/api/careers](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Servicio---Endpoints#carreras---apicareees)
-  *[/api/courses](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Servicio---Endpoints#cursos---apicourses)
+  * [/api/courses](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Servicio---Endpoints#cursos---apicourses)
 
