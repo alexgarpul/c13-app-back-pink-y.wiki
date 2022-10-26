@@ -7,17 +7,17 @@ A continuación podrás ver los modelos, controladores y las rutas también llam
   *
 
 ## Modelos - Entidades
-  *
-  * 
-  * 
-  * 
-  *
+  * [Usuario - user](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Modelo-Entidades#usuario-user)
+  * [Artículo - article](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Modelo-Entidades#artículo-article)
+  * [Noticia - novelty](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Modelo-Entidades#noticia-novelty)
+  * [Curso - course](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Modelo-Entidades#curso-course)
+  *[Carrera - career](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Modelo-Entidades#carrera-career)
 
 ## Lógica del Negocio
+  * [Usuario público](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Lógica-del-Negocio#el-usuario-público-podrá)
+  *[Usuario estudiante](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Lógica-del-Negocio#el-usuario-estudiante-podrá)
   *
-  *
-  *
- 
+ [Usuario administrador](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Lógica-del-Negocio#el-usuario-administrador-tendrá)
 ## Servicio - Endpoints
   * 
   * 
