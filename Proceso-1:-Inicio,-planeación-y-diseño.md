@@ -15,9 +15,8 @@ A continuación podrás ver los modelos, controladores y las rutas también llam
 
 ## Lógica del Negocio
   * [Usuario público](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Lógica-del-Negocio#el-usuario-público-podrá)  
-* [Usuario estudiante](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Lógica-del-Negocio#el-usuario-estudiante-podrá)
-  *
- [Usuario administrador](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Lógica-del-Negocio#el-usuario-administrador-tendrá)
+  * [Usuario estudiante](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Lógica-del-Negocio#el-usuario-estudiante-podrá)
+  * [Usuario administrador](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Lógica-del-Negocio#el-usuario-administrador-tendrá)
 
 ## Servicio - Endpoints
   * [/api/users](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Servicio---Endpoints#usuarios---apiusers)
