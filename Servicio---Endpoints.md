@@ -1,4 +1,4 @@
-Se recomienda mirar el documento   antes de hacer una peticion 
+Se recomienda mirar el documento [Formas de enviar y recibir datos en las peticiones realizadas](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Formas-de-enviar-y-recibir-datos-en-las-peticiones-realizadas) antes de hacer una peticion 
 
 ## Usuarios - `/api/users`
 N° | Servicio | Ruta | Verbo | Parámetro | Consultas (con * son obligatorias) | Cuerpo
