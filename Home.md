@@ -13,6 +13,10 @@ Crear una ``API-REST`` la cual tendrá los datos de nuestra escuela.
 ## Procesos de creación
   1. [Proceso 1: Inicio, planeación y diseño](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Proceso-1:-Inicio,-planeación-y-diseño)
 
+## Diagrama
+
+[Diagrama](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Diagrama)
+
 Proyecto que se ejecutara: 
   * [App-C13-Back](https://github.com/alexgarpul/c13-app-back-pink-y)
 
