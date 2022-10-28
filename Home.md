@@ -16,6 +16,6 @@ Crear una ``API-REST`` la cual tendrá los datos de nuestra escuela.
 ## Diagrama
 
 
-Proyecto que se ejecutara: 
+## Proyecto que se ejecutara: 
 
 
