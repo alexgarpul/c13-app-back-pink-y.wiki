@@ -16,6 +16,8 @@ Crear una ``API-REST`` la cual tendrá los datos de nuestra escuela.
 ## Diagrama
 
 
+
 ## Proyecto que se ejecutara: 
 
+[C13-app-back-pink-y](https://github.com/alexgarpul/c13-app-back-pink-y)
 
