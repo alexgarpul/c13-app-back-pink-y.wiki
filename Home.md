@@ -6,7 +6,7 @@ Esta aplicación llamada (App C13) estará diseñada para la gestión administra
 
 Crear una ``API-REST`` la cual tendrá los datos de nuestra escuela.
 
-### El equipo esta formado por
+### El equipo está formado por
   * [Alexander García](https://github.com/alexgarpul)
   * 
 
@@ -14,8 +14,6 @@ Crear una ``API-REST`` la cual tendrá los datos de nuestra escuela.
   1. [Proceso 1: Inicio, planeación y diseño](https://github.com/alexgarpul/c13-app-back-pink-y/wiki/Proceso-1:-Inicio,-planeación-y-diseño)
 
 ## Diagrama
-
-
 
 ## Proyecto que se ejecutara: 
 
