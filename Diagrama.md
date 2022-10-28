@@ -1,1 +1,2 @@
-Aquí encontraras el modelo de entidad relación graficado
+Aquí encontrarás el modelo de entidad relación graficado
+
